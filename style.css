@@ -1,5 +1,36 @@
 body {
-    background-image: url('wood.webp');
+    /*background-image: url('wood.webp');*/
+    background-color: seagreen;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.past {
+    background-color: powderblue;
+}
+.future {
+    background-color: grey;
+}
+
+
+h1 {
+    align-self: center;
+    color: coral;
+    text-shadow: 1px 1px 2px black;
+}
+
+h2 {
+    align-self: center;
+    color: #ffff;
+    text-shadow: 1px 1px 2px black;
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+    align-self: center;
+    align-items: center;
+    gap: 50px;
 }
 
 
@@ -10,3 +41,55 @@ body {
     flex-direction: column;
 }
 
+.section {
+    background-color: DimGrey;
+    width: fit-content;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    border: 3px double Sienna;
+    padding: 10px;
+    align-items: center;
+}
+
+.section-past {
+    background-color: green;
+    width: fit-content;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    border: 3px double forestgreen;
+    padding: 10px;
+    align-items: center;
+}
+
+.section-future {
+    background-color: navy;
+    width: fit-content;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    border: 3px double forestgreen;
+    padding: 10px;
+    align-items: center;
+}
+
+
+.row {
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+}
+
+figure {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex: 1;
+}
+
+
+figcaption {
+    text-align: center;
+    color: red;
+}

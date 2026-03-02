@@ -1,5 +1,5 @@
 let selectElement = document.getElementById('pokemonSelect');
-fetch('pokedex.txt') // The path to your text file
+fetch('/pokedex.txt') // The path to your text file
   .then(response => response.text()) // Parses the response as plain text
   .then(text => {
     var pokemon = text.split("\n");
